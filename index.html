@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+    <title>PORTFOLIO</title>
+</head>
+<body>
+
+    <header>
+        <h3>Helloo, Beautiful people of the world!</h3>
+        <h1>KARYLLE B. MABOLOC</h1>
+        <p>A short description of my skills and experience.</p>
+    </header>
+
+    <!-- NAVIGATION BUTTONS -->
+    <nav>
+        <button class="nav-button" onclick="showSection('about')">About Me</button>
+        <button class="nav-button" onclick="showSection('skills-projects')">Skills and Projects</button>
+        <button class="nav-button" onclick="showSection('certifications')">Certifications and Recognitions</button>
+        <button class="nav-button" onclick="showSection('works')">Visual Works</button>
+    </nav>
+
+    <hr>
+
+    <!-- SECTION 1: ABOUT ME (Includes Contacts, Education, and Work Exp) -->
+    <div id="about" class="portfolio-section">
+        <h3>About Me</h3>
+        <p>
+            I am a detail-oriented Information Technology student and multimedia designer driven by a passion for building secure, efficient, and visually compelling digital solutions. With a robust foundational background in network systems administration, cybersecurity principles, and full-stack development, I bridge the gap between functional technical infrastructure and high-impact visual design. I thrive on solving complex technical problems while maintaining a sharp eye for user-centered aesthetics.
+        </p>
+
+        <h3>Contact Information</h3>
+        <ul>
+            <li><strong>Email:</strong> karyllebmaboloc@gmail.com</li>
+            <li><strong>Phone:</strong> 09606099553</li>
+            <li><strong>Location:</strong> Mandaluyong City, National Capital Region</li>
+            <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/karylle-maboloc-20081b1ba/" target="_blank">karylle-maboloc-20081b1ba</a></li>
+            <li><strong>GitHub:</strong> <a href="https://github.com/karylle1111" target="_blank">karylle1111</a></li>
+        </ul>
+        
+        <hr>
+        <h2>Education</h2>
+        <p><strong>Diploma in Information Technology</strong> — 2024 - Present<br>
+        Polytechnic University of the Philippines</p>
+        <ul>
+            <li>GWA: 1.24 (1st Year) | 1.19 (2nd Year - First Semester) — President's List</li>
+        </ul>
+
+        <p><strong>STEM - Science, Technology, Engineering, and Mathematics</strong> — 2022 - 2024<br>
+        Rizal Technological University</p>
+        <ul>
+            <li>General Average: 94.3 (Grade 11) | 96.5 (Grade 12) — With High Honors</li>
+        </ul>
+
+        <hr>
+        <h2>Professional Experience</h2>
+        <p><strong>Customer Service Associate</strong> — Jan - Feb 2026<br>
+        FlowerStore.ph, 5F A&V Crystal Tower, 105 Esteban St., Legazpi Village, Makati</p>
+        <ul>
+            <li>Managed multi-channel customer support, including inbound calls, emails, and live chats efficiently resolving inquiries and providing excellent service to ensure a positive customer experience.</li>
+        </ul>
+
+        <p><strong>Work Immersion - 80 Hours</strong> — April - May 2024<br>
+        Mushroom and Biotech Research and Development Center, Rizal Technological University</p>
+        <ul>
+            <li>Facilitated laboratory operations and research reporting by efficiently maintaining equipment, documenting project data, and executing assigned tasks.</li>
+        </ul>
+    </div>
+
+    <!-- SECTION 2: SKILLS AND PROJECTS -->
+    <div id="skills-projects" class="portfolio-section">
+        <h2>Skills</h2>
+        <ul>
+            <li><strong>Software & Web Development:</strong> Basic C, C++, Java, HTML, CSS, and Web Security Fundamentals</li>
+            <li><strong>Hardware & Networking:</strong> System Servicing & Repair, Network Setup, and Cabling</li>
+            <li><strong>Visual & UI/UX Design:</strong> Adobe Photoshop, Illustrator, UI/UX Principles, and Logo & Print Design</li>
+            <li><strong>Core IT Competencies:</strong> Cybersecurity Basics, Technical Troubleshooting, and Technical Documentation</li>
+            <li><strong>Soft Skills:</strong> Analytical Problem-Solving, Team Collaboration, Effective Communication, Critical Thinking, and Time Management</li>
+        </ul>
+
+        <hr>
+        <h2>Projects</h2>
+        <ul>
+    <li>
+        <strong>Altura-579 Smart Health & Consumption Tracker</strong>
+        <ul>
+            <li><strong>Core System & Usage:</strong> A localized public health monitoring platform designed to digitize community health records for Barangay 579 and Altura Public Market. The core application processes survey workflows via a three-path selection tier (Full Survey, Quick Report, and Report Issue). It utilizes conditional form processing logic to dynamically render context-specific medical input metrics (such as fever and abdominal pain triggers) only when a path requires them, optimizing user flow and interface footprint.</li>
+            <li><strong>Tech Stack Used:</strong> HTML5, CSS3, JavaScript (for UI logic and dynamic visibility rules), PHP, and MySQL</li>
+            <li><strong>Click to Visit:</strong> <a href="https://iskout.gt.tc/iSkout/" target="_blank">Altura-579 Smart Health & Consumption Tracker</a></li>
+        </ul>
+    </li>
+    <br>
+    <li>
+        <strong>iSkout: An Integrated Campus Commerce Directory and Real-Time Student Merchant Mapping Platform for PUP Sta. Mesa</strong>
+        <ul>
+            <li><strong>Core System & Usage:</strong> iSkout is a student-tailored campus directory that connects the university community with local merchants and student sellers. It allows users to easily discover categorized services like food, study spaces, and repairs, rentals, supplies, and printing while maintaining a trusted marketplace through community reporting and active administrative moderation.</li>
+            <li><strong>Tech Stack Used:</strong> HTML5, CSS3, JavaScript (for UI logic and dynamic visibility rules), PHP, and MySQL</li>
+            <li><strong>Click to Visit:</strong> <a href="https://iskout.gt.tc/iSkout/" target="_blank">iSkout</a></li>
+        </ul>
+    </li>
+</ul>
+    </div>
+
+    <div id="certifications" class="portfolio-section">
+    
+    <h2>TESDA National Certificates</h2>
+<ul>
+    <li>
+        <strong>Computer Systems Servicing NC II</strong>
+        <ul>
+            <li><strong>Issued:</strong> November 2024</li>
+            <li><strong>Certificate Number:</strong> 24131402027760</li>
+            <li><strong>Description:</strong> I developed industry-standard, hands-on technical expertise across four core areas. Specifically, I mastered how to install and configure computer systems, which ranges from building hardware to deploying operating systems. Furthermore, I gained the practical skills necessary to set up computer networks and set up computer servers, while sharpening my diagnostic abilities to effectively maintain and repair computer systems and networks.</li>
+            <li>
+                <strong>Certificate View:</strong>
+                <br><br>
+                <!-- Direct JPG Preview Display -->
+                <img src="https://lh3.googleusercontent.com/d/1h3H_a4eyayKUVywq-WScTWAqcU3iugf1" alt="Computer Systems Servicing NC II Certificate" style="width: 100%; max-width: 700px; height: auto; border: 1px solid #ddd; border-radius: 4px;">
+                <br><br>
+                <p><small>Can't view the preview? <a href="https://drive.google.com/file/d/1h3H_a4eyayKUVywq-WScTWAqcU3iugf1/view?usp=drive_link" target="_blank">Open the Image on Google Drive</a></small></p>
+            </li>
+        </ul>
+    </li>
+    <br>
+    <li>
+    <strong>Visual Graphic Design NC III</strong>
+    <ul>
+        <li><strong>Issued:</strong> October 2025</li>
+        <li><strong>Certificate Number:</strong> 25131103034609</li>
+        <li><strong>Description:</strong> I developed advanced visual communication and technical design skills tailored for various industries. I mastered the creative and strategic process required to develop designs for logos and develop designs for print media, ensuring strong brand identity across physical materials. Additionally, I expanded my digital and spatial capabilities by learning how to develop designs for user interfaces and user experiences (UI/UX), design booths and product/window displays for experiential marketing, and develop designs for product packaging that blend aesthetics with functionality.</li>
+        <li>
+            <strong>Certificate View:</strong>
+            <br><br>
+            <img src="https://lh3.googleusercontent.com/d/1RijJVFzq6jQC7t63ty1Apc7BkdUUh42g" alt="Visual Graphic Design NC III Certificate" style="width: 100%; max-width: 700px; height: auto; border: 1px solid #ddd; border-radius: 4px;">
+            <br><br>
+            <p><small>Can't view the preview? <a href="https://drive.google.com/file/d/1RijJVFzq6jQC7t63ty1Apc7BkdUUh42g/view?usp=sharing" target="_blank">Open the Image on Google Drive</a></small></p>
+        </li>
+    </ul>
+</li>
+</ul>
+
+    <hr>
+    <h2>Training Participations</h2>
+<ul>
+    <li>
+    <strong>Web Developer Security Training - Hacksplaining Security Training</strong>
+    <ul>
+        <li><strong>Issued:</strong> June 2026</li>
+        <li><strong>Description:</strong> Completed interactive, hands-on secure coding training focused on identifying and remediating critical web application vulnerabilities, including the OWASP Top 10. Developed a strong understanding of defensive coding practices and how to mitigate real-world exploits like SQL injection, cross-site scripting (XSS), and data breaches.</li>
+        <li>
+            <strong>Certificate View:</strong>
+            <br><br>
+            <!-- Updated with your new Hacksplain file ID -->
+            <img src="https://lh3.googleusercontent.com/d/1xmt4B-On18yACNZncm2C32iuelqdg6r7" alt="Hacksplaining Security Training Certificate" style="width: 100%; max-width: 700px; height: auto; border: 1px solid #ddd; border-radius: 4px;">
+            <br><br>
+            <p><small>Can't view the preview? <a href="https://drive.google.com/file/d/1xmt4B-On18yACNZncm2C32iuelqdg6r7/view?usp=drive_link" target="_blank">Open the Image on Google Drive</a></small></p>
+        </li>
+    </ul>
+</li>
+    <br>
+   <li>
+    <strong>Introduction to Cybersecurity - Cisco Networking Academy</strong>
+    <ul>
+        <li><strong>Issued:</strong> December 2025</li>
+        <li><strong>Description:</strong> Gained foundational knowledge of the global cybersecurity landscape, focusing on common cyber threats, attack vectors, and techniques used by threat actors. Developed essential skills in personal and organizational data privacy, threat detection, and the implementation of fundamental defense strategies to safeguard networks and digital assets.</li>
+        <li>
+            <strong>Certificate View:</strong>
+            <br><br>
+            <!-- Updated with the correct file ID link -->
+            <img src="https://lh3.googleusercontent.com/d/15YPy10Q11MaZFSAJHs6TQM5-U87sAnu9" alt="Cisco Introduction to Cybersecurity Certificate" style="width: 100%; max-width: 700px; height: auto; border: 1px solid #ddd; border-radius: 4px;">
+            <br><br>
+            <p><small>Can't view the preview? <a href="https://drive.google.com/file/d/15YPy10Q11MaZFSAJHs6TQM5-U87sAnu9/view?usp=drive_link" target="_blank">Open the Image on Google Drive</a></small></p>
+        </li>
+    </ul>
+</li>
+</ul>
+</div>
+
+<div id="works" class="portfolio-section">
+    <h3>Visual Works</h3>
+    </div>
+</div>
+</body>
+</html>
